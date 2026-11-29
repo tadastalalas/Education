@@ -1,7 +1,7 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <NPCCharacters>
  
-  <NPCCharacter id="lt_education_book_vendor1"
+  <NPCCharacter id="education_book_vendor1"
                 default_group="Infantry"
                 level="26"
                 age="30"
@@ -80,7 +80,7 @@
     </Equipments>
   </NPCCharacter>
  
-  <NPCCharacter id="lt_education_book_vendor2"
+  <NPCCharacter id="education_book_vendor2"
                 default_group="Infantry"
                 level="26"
                 age="20"
@@ -157,7 +157,7 @@
     </Equipments>
   </NPCCharacter>
 
-<NPCCharacter id="lt_education_book_vendor3"
+<NPCCharacter id="education_book_vendor3"
                 default_group="Infantry"
                 level="26"
                 age="50"

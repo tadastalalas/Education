@@ -1,21 +1,7 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Items>
-<!--
-  <Item id="education_book_test"
-        name="Book for Testing"
-        mesh="lt_book_mesh"
-        item_category="book"
-        is_merchandise="false"
-        appearance="9"
-        IsFood="false"
-        value="1"
-        weight="0.5"
-        Type="Goods">
-    <Flags Civilian="true" />
-  </Item>-->
-
    <Item id="education_book_onehanded1"
-        name="{=LTE00401}Book: A Study of Sword and Shield"
+        name="{=EDU0000008}Book: A Study of Sword and Shield"
         mesh="lib_book_open_c"
         item_category="book"
 		    is_merchandise="false"
@@ -26,7 +12,7 @@
     <Flags Civilian="true" />
   </Item>
   <Item id="education_book_twohanded1"
-        name="{=LTE00402}Book: A Guide to Two-Handed Axes"
+        name="{=EDU0000009}Book: A Guide to Two-Handed Axes"
         mesh="lib_book_open_c"
         item_category="book"
 		    is_merchandise="false"
@@ -37,7 +23,7 @@
     <Flags Civilian="true" />
   </Item>
   <Item id="education_book_polearm1"
-        name="{=LTE00403}Book: History of Spears"
+        name="{=EDU0000010}Book: History of Spears"
         mesh="lib_book_open_c"
         item_category="book"
 		    is_merchandise="false"
@@ -48,7 +34,7 @@
     <Flags Civilian="true" />
   </Item>
   <Item id="education_book_bow1"
-        name="{=LTE00404}Book: The Archer's Precision"
+        name="{=EDU0000011}Book: The Archer's Precision"
         mesh="lib_book_open_d"
         item_category="book"
 		    is_merchandise="false"
@@ -59,7 +45,7 @@
     <Flags Civilian="true" />
   </Item>
   <Item id="education_book_crossbow1"
-        name="{=LTE00405}Book: The Crossbow Chronicles"
+        name="{=EDU0000012}Book: The Crossbow Chronicles"
         mesh="lib_book_open_d"
         item_category="book"
 		    is_merchandise="false"
@@ -70,7 +56,7 @@
     <Flags Civilian="true" />
   </Item>
   <Item id="education_book_throwing1"
-        name="{=LTE00406}Book: Mastering Throwing Weaponry"
+        name="{=EDU0000013}Book: Mastering Throwing Weaponry"
         mesh="lib_book_open_d"
         item_category="book"
 		    is_merchandise="false"
@@ -81,7 +67,7 @@
     <Flags Civilian="true" />
   </Item>
   <Item id="education_book_riding1"
-        name="{=LTE00407}Book: The Control of the War Horse"
+        name="{=EDU0000014}Book: The Control of the War Horse"
         mesh="lt_book_mesh"
         item_category="book"
 		    is_merchandise="false"
@@ -92,7 +78,7 @@
     <Flags Civilian="true" />
   </Item>
   <Item id="education_book_ahthletics1"
-        name="{=LTE00408}Book: Warriors' Guide to Athletics"
+        name="{=EDU0000015}Book: Warriors' Guide to Athletics"
         mesh="lt_book_mesh"
         item_category="book"
 		    is_merchandise="false"
@@ -103,7 +89,7 @@
     <Flags Civilian="true" />
   </Item>
   <Item id="education_book_smithing1"
-        name="{=LTE00409}Book: The Majestic Forge"
+        name="{=EDU0000016}Book: The Majestic Forge"
         mesh="lt_book_mesh"
         item_category="book"
 	    	is_merchandise="false"
@@ -114,7 +100,7 @@
     <Flags Civilian="true" />
   </Item>
   <Item id="education_book_scouting1"
-        name="{=LTE00410}Book: True Scouts"
+        name="{=EDU0000017}Book: True Scouts"
         mesh="lib_book_closed_b"
         item_category="book"
 		    is_merchandise="false"
@@ -125,7 +111,7 @@
     <Flags Civilian="true" />
   </Item>
   <Item id="education_book_tactics1"
-        name="{=LTE00411}Book: Commander Tactics"
+        name="{=EDU0000018}Book: Commander Tactics"
         mesh="lib_book_closed_b"
         item_category="book"
 		    is_merchandise="false"
@@ -136,7 +122,7 @@
     <Flags Civilian="true" />
   </Item>
   <Item id="education_book_roguery1"
-        name="{=LTE00412}Book: In the Shadows"
+        name="{=EDU0000019}Book: In the Shadows"
         mesh="lib_book_closed_b"
         item_category="book"
 	    	is_merchandise="false"
@@ -147,7 +133,7 @@
     <Flags Civilian="true" />
   </Item>
   <Item id="education_book_charm1"
-        name="{=LTE00413}Book: Charming Conversations"
+        name="{=EDU0000020}Book: Charming Conversations"
         mesh="lib_book_open_a"
         item_category="book"
 	    	is_merchandise="false"
@@ -158,7 +144,7 @@
     <Flags Civilian="true" />
   </Item>
   <Item id="education_book_leadership1"
-        name="{=LTE00414}Book: Leadership Lore for Lords"
+        name="{=EDU0000021}Book: Leadership Lore for Lords"
         mesh="lib_book_open_a"
         item_category="book"
 		    is_merchandise="false"
@@ -169,7 +155,7 @@
     <Flags Civilian="true" />
   </Item>
   <Item id="education_book_trade1"
-        name="{=LTE00415}Book: Guild's Guidebook of Commerce"
+        name="{=EDU0000022}Book: Guild's Guidebook of Commerce"
         mesh="lib_book_open_a"
         item_category="book"
 		    is_merchandise="false"
@@ -180,7 +166,7 @@
     <Flags Civilian="true" />
   </Item>
   <Item id="education_book_steward1"
-        name="{=LTE00416}Book: Effective Resource Management"
+        name="{=EDU0000023}Book: Effective Resource Management"
         mesh="lib_book_closed_a"
         item_category="book"
 		    is_merchandise="false"
@@ -191,7 +177,7 @@
     <Flags Civilian="true" />
   </Item>
   <Item id="education_book_medicine1"
-        name="{=LTE00417}Book: Chirurgeon's Register"
+        name="{=EDU0000024}Book: Chirurgeon's Register"
         mesh="lib_book_closed_a"
         item_category="book"
 		    is_merchandise="false"
@@ -202,7 +188,7 @@
     <Flags Civilian="true" />
   </Item>
   <Item id="education_book_engineering1"
-        name="{=LTE00418}Book: Architectural Annals of Engineering"
+        name="{=EDU0000025}Book: Architectural Annals of Engineering"
         mesh="lib_book_closed_a"
         item_category="book"
 		    is_merchandise="false"
@@ -215,7 +201,7 @@
 
 
    <Item id="education_book_onehanded2"
-        name="{=LTE00419}Scroll: Steel Sword Saga"
+        name="{=EDU0000026}Scroll: Steel Sword Saga"
         mesh="lib_scroll_a"
         item_category="book"
 		    is_merchandise="false"
@@ -226,7 +212,7 @@
     <Flags Civilian="true" />
   </Item>
   <Item id="education_book_twohanded2"
-        name="{=LTE00420}Scroll: War Hammer Writings"
+        name="{=EDU0000027}Scroll: War Hammer Writings"
         mesh="lib_scroll_a"
         item_category="book"
 		    is_merchandise="false"
@@ -237,7 +223,7 @@
     <Flags Civilian="true" />
   </Item>
   <Item id="education_book_polearm2"
-        name="{=LTE00421}Scroll: Glaive Guidebook"
+        name="{=EDU0000028}Scroll: Glaive Guidebook"
         mesh="lib_scroll_a"
         item_category="book"
 		    is_merchandise="false"
@@ -248,7 +234,7 @@
     <Flags Civilian="true" />
   </Item>
   <Item id="education_book_bow2"
-        name="{=LTE00422}Scroll: Bow and Arrow Booklet"
+        name="{=EDU0000029}Scroll: Bow and Arrow Booklet"
         mesh="lib_scroll_b"
         item_category="book"
 		    is_merchandise="false"
@@ -259,7 +245,7 @@
     <Flags Civilian="true" />
   </Item>
   <Item id="education_book_crossbow2"
-        name="{=LTE00423}Scroll: Crossbow Compendium"
+        name="{=EDU0000030}Scroll: Crossbow Compendium"
         mesh="lib_scroll_b"
         item_category="book"
 		    is_merchandise="false"
@@ -270,7 +256,7 @@
     <Flags Civilian="true" />
   </Item>
   <Item id="education_book_throwing2"
-        name="{=LTE00424}Scroll: Dart and Javelin Journal"
+        name="{=EDU0000031}Scroll: Dart and Javelin Journal"
         mesh="lib_scroll_b"
         item_category="book"
 		    is_merchandise="false"
@@ -281,7 +267,7 @@
     <Flags Civilian="true" />
   </Item>
   <Item id="education_book_riding2"
-        name="{=LTE00425}Scroll: Cavalry Chronicles Archive"
+        name="{=EDU0000032}Scroll: Cavalry Chronicles Archive"
         mesh="lib_scroll_c"
         item_category="book"
 		    is_merchandise="false"
@@ -292,7 +278,7 @@
     <Flags Civilian="true" />
   </Item>
   <Item id="education_book_ahthletics2"
-        name="{=LTE00426}Scroll: Fitness Fables"
+        name="{=EDU0000033}Scroll: Fitness Fables"
         mesh="lib_scroll_c"
         item_category="book"
 		    is_merchandise="false"
@@ -303,7 +289,7 @@
     <Flags Civilian="true" />
   </Item>
   <Item id="education_book_smithing2"
-        name="{=LTE00427}Scroll: Bladesmithing Briefs"
+        name="{=EDU0000034}Scroll: Bladesmithing Briefs"
         mesh="lib_scroll_c"
         item_category="book"
 	    	is_merchandise="false"
@@ -314,7 +300,7 @@
     <Flags Civilian="true" />
   </Item>
   <Item id="education_book_scouting2"
-        name="{=LTE00428}Scroll: Pathfinder's Pages"
+        name="{=EDU0000035}Scroll: Pathfinder's Pages"
         mesh="lib_scroll_d"
         item_category="book"
 		    is_merchandise="false"
@@ -325,7 +311,7 @@
     <Flags Civilian="true" />
   </Item>
   <Item id="education_book_tactics2"
-        name="{=LTE00429}Scroll: Battle Tactics Manuscript"
+        name="{=EDU0000036}Scroll: Battle Tactics Manuscript"
         mesh="lib_scroll_d"
         item_category="book"
 		    is_merchandise="false"
@@ -336,7 +322,7 @@
     <Flags Civilian="true" />
   </Item>
   <Item id="education_book_roguery2"
-        name="{=LTE00430}Scroll: Rogue's Reminiscences"
+        name="{=EDU0000037}Scroll: Rogue's Reminiscences"
         mesh="lib_scroll_d"
         item_category="book"
 	    	is_merchandise="false"
@@ -347,7 +333,7 @@
     <Flags Civilian="true" />
   </Item>
   <Item id="education_book_charm2"
-        name="{=LTE00431}Scroll: Charisma Arts"
+        name="{=EDU0000038}Scroll: Charisma Arts"
         mesh="lib_scroll_e"
         item_category="book"
 	    	is_merchandise="false"
@@ -358,7 +344,7 @@
     <Flags Civilian="true" />
   </Item>
   <Item id="education_book_leadership2"
-        name="{=LTE00432}Scroll: Leadership Lessons"
+        name="{=EDU0000039}Scroll: Leadership Lessons"
         mesh="lib_scroll_e"
         item_category="book"
 		    is_merchandise="false"
@@ -369,7 +355,7 @@
     <Flags Civilian="true" />
   </Item>
   <Item id="education_book_trade2"
-        name="{=LTE00433}Scroll: Merchant Memoirs"
+        name="{=EDU0000040}Scroll: Merchant Memoirs"
         mesh="lib_scroll_e"
         item_category="book"
 		    is_merchandise="false"
@@ -380,7 +366,7 @@
     <Flags Civilian="true" />
   </Item>
   <Item id="education_book_steward2"
-        name="{=LTE00434}Scroll: Steward's Ledger"
+        name="{=EDU0000041}Scroll: Steward's Ledger"
         mesh="lib_scroll_f"
         item_category="book"
 		    is_merchandise="false"
@@ -391,7 +377,7 @@
     <Flags Civilian="true" />
   </Item>
   <Item id="education_book_medicine2"
-        name="{=LTE00435}Scroll: Remedies and Recipes"
+        name="{=EDU0000042}Scroll: Remedies and Recipes"
         mesh="lib_scroll_f"
         item_category="book"
 		    is_merchandise="false"
@@ -402,7 +388,7 @@
     <Flags Civilian="true" />
   </Item>
   <Item id="education_book_engineering2"
-        name="{=LTE00436}Scroll: Fortification Formulas"
+        name="{=EDU0000043}Scroll: Fortification Formulas"
         mesh="lib_scroll_f"
         item_category="book"
 		    is_merchandise="false"
@@ -412,6 +398,4 @@
         Type="Goods">
     <Flags Civilian="true" />
   </Item>
-
-
 </Items>

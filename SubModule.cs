@@ -1,124 +1,107 @@
-﻿using HarmonyLib;
 using System;
-using TaleWorlds.CampaignSystem;
-using TaleWorlds.Core;
-using TaleWorlds.MountAndBlade;
 using Bannerlord.UIExtenderEx;
+using Education.Behaviors;
+using Education.Core;
+using Education.Diagnostics;
+using Education.UI;
+using HarmonyLib;
+using TaleWorlds.CampaignSystem;
 using TaleWorlds.CampaignSystem.GameState;
-using TaleWorlds.InputSystem;
+using TaleWorlds.Core;
 using TaleWorlds.Engine;
-using LT.Logger;
-using LT.Helpers;
-using LT.UI;
+using TaleWorlds.InputSystem;
+using TaleWorlds.MountAndBlade;
 
-namespace LT_Education
+namespace Education;
+
+public class SubModule : MBSubModuleBase
 {
+    private const string BannerKingsModuleId = "BannerKings";
+    private const string BookStashOpenSound = "event:/ui/notification/quest_start";
 
-    public class SubModule : MBSubModuleBase
+    private Harmony? _harmony;
+    private UIExtender? _uiExtender;
+
+    // PatchAll runs here: attribute patches are active from module load on.
+    protected override void OnSubModuleLoad()
     {
-
-        protected override void OnGameStart(Game game, IGameStarter gameStarterObject)
+        base.OnSubModuleLoad();
+        try
         {
-            try
-            {
-                if (gameStarterObject is not CampaignGameStarter) return;
-                if (game.GameType is not Campaign) return;
-
-                ((CampaignGameStarter)gameStarterObject).AddBehavior((CampaignBehaviorBase)new LT_EducationBehaviour());
-
-                //Logger.IMGrey("LT_Education loaded");
-            }
-            catch (Exception ex)
-            {
-                LTLogger.IMRed("{=LTE_PVfXG2f}LT_Education: An Error occurred, when trying to load the mod into your current game.");
-                LTLogger.LogError(ex);
-            }
+            _harmony = new Harmony(ModInfo.HarmonyId);
+            // Assembly passed explicitly: the no-argument PatchAll() takes it from the call stack, which under the
+            // module loader can be the loader's assembly, so no patch would be applied.
+            _harmony.PatchAll(typeof(SubModule).Assembly);
+            _uiExtender = UIExtender.Create(ModInfo.UIExtenderId);
+            _uiExtender.Register(typeof(SubModule).Assembly);
+            _uiExtender.Enable();
+            EduLog.Debug("Patches and UI extensions applied.");
         }
-
-        // works also
-        //protected override void InitializeGameStarter(Game game, IGameStarter gameStarterObject)
-        //{
-        //    if (gameStarterObject is CampaignGameStarter started) { 
-        //        started.AddBehavior(new LT_EducationBehaviour());
-        //    }
-        //}
-
-        protected override void OnSubModuleLoad()
+        catch (Exception ex)
         {
-            base.OnSubModuleLoad();
-            Harmony harmony = new Harmony("lt_education");
-            harmony.PatchAll();
-
-            UIExtender _UIextender = new UIExtender("lt_education");
-            _UIextender.Register(typeof(SubModule).Assembly);
-            _UIextender.Enable();
-
+            EduLog.Error("PatchAll failed.", ex);
+            throw;
         }
-
-        public override void OnMissionBehaviorInitialize(Mission mission)
-        {
-            //base.OnMissionBehaviorInitialize(mission);
-            //mission.AddMissionBehavior(new LT_EducationMissionView());
-        }
-
-        protected override void OnBeforeInitialModuleScreenSetAsRoot()
-        {
-            LTLogger.IMGrey(LTHelpers.GetModName() + " Loaded");
-        }
-
-
-        protected override void OnApplicationTick(float dt)
-        {
-            if (Game.Current != null)
-            {
-                // F12 must be a fresh press, otherwise holding the keys reopens the window every frame
-                if (Input.IsKeyDown(InputKey.LeftAlt) && Input.IsKeyPressed(InputKey.F12) &&
-                    Game.Current.GameStateManager.ActiveState.GetType() == typeof(MapState) && !Game.Current.GameStateManager.ActiveState.IsMenuState)
-                {
-                    SoundEvent.PlaySound2D("event:/ui/notification/quest_start");
-                    LTUIManager.Instance.ShowWindow("BookStash", "");
-                }
-
-                //if (Input.IsKeyDown(InputKey.F11) && 
-                //  Game.Current.GameStateManager.ActiveState.GetType() == typeof(MapState) && !Game.Current.GameStateManager.ActiveState.IsMenuState && !Game.Current.GameStateManager.ActiveState.IsMission)
-                //{
-                //    //LTLogger.IMRed("F11");
-                //    //MBInformationManager.Clear();   // does not clear round notification
-                //}
-
-            }
-        }
-
-
-        public override void OnGameInitializationFinished(Game game)
-        {
-            base.OnGameInitializationFinished(game);
-
-            try
-            {
-                string[] modulesNames = Utilities.GetModulesNames();
-                for (int i = 0; i < modulesNames.Length; i++)
-                {
-                    //LTLogger.IMRed(modulesNames[i]);
-                    if (modulesNames[i] == "BannerKings")
-                    {
-                        if (LT_EducationBehaviour.Instance != null)
-                        {
-                            LT_EducationBehaviour.Instance._bannerKingsActive = true;
-                            //#if DEBUG
-                            //                            //LTLogger.IMGreen("BannerKings detected");
-                            //#endif
-                        }
-                    }
-                }
-            }
-            catch (Exception ex)
-            {
-                LTLogger.LogError(ex);
-            }
-
-        }
-
     }
 
+    protected override void OnSubModuleUnloaded()
+    {
+        base.OnSubModuleUnloaded();
+        _harmony?.UnpatchAll(ModInfo.HarmonyId);
+    }
+
+    protected override void OnGameStart(Game game, IGameStarter gameStarterObject)
+    {
+        base.OnGameStart(game, gameStarterObject);
+        try
+        {
+            if (gameStarterObject is not CampaignGameStarter campaignStarter) return;
+            if (game.GameType is not Campaign) return;
+
+            ModSettings.Reload();
+            EduLog.Debug(ModInfo.ModuleId + " v" + ModInfo.Version + " loaded.");
+            campaignStarter.AddBehavior(new EducationBehaviour());
+        }
+        catch (Exception ex)
+        {
+            EducationMessages.ShowRed(Texts.Ids.EducationAnErrorOccurred);
+            EduLog.Error("Could not add the Education behavior to the game.", ex);
+        }
+    }
+
+    // Alt+F12 on the campaign map opens the Book Stash.
+    protected override void OnApplicationTick(float dt)
+    {
+        if (Game.Current == null) return;
+
+        // F12 must be a fresh press, otherwise holding the keys reopens the window every frame
+        if (Input.IsKeyDown(InputKey.LeftAlt) && Input.IsKeyPressed(InputKey.F12) &&
+            Game.Current.GameStateManager.ActiveState.GetType() == typeof(MapState) && !Game.Current.GameStateManager.ActiveState.IsMenuState)
+        {
+            SoundEvent.PlaySound2D(BookStashOpenSound);
+            UIManager.Instance.ShowWindow(UIManager.BookStashWindowId);
+        }
+    }
+
+    public override void OnGameInitializationFinished(Game game)
+    {
+        base.OnGameInitializationFinished(game);
+
+        try
+        {
+            string[] modulesNames = Utilities.GetModulesNames();
+            for (int i = 0; i < modulesNames.Length; i++)
+            {
+                if (modulesNames[i] == BannerKingsModuleId && EducationBehaviour.Instance != null)
+                {
+                    EducationBehaviour.Instance._bannerKingsActive = true;
+                    EduLog.Debug("Banner Kings detected.");
+                }
+            }
+        }
+        catch (Exception ex)
+        {
+            EduLog.Error("Could not check for Banner Kings.", ex);
+        }
+    }
 }

@@ -1,54 +1,56 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Module>
-  <Id value="$modulename$" />
+<Module xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance'
+        xsi:noNamespaceSchemaLocation="https://raw.githubusercontent.com/BUTR/Bannerlord.XmlSchemas/master/SubModule.xsd">
+  <Id value="$moduleid$" />
   <Name value="$modulename$" />
   <Version value="v$version$" />
   <DefaultModule value="false" />
   <ModuleCategory value="Singleplayer"/>
   <ModuleType value="Community" />
-    <DependedModules>
-      <DependedModule Id="Bannerlord.Harmony" DependentVersion="v2.4.2"/>
-      <DependedModule Id="Bannerlord.UIExtenderEx" DependentVersion="v2.13.3"/>
-      <DependedModule Id="Native" DependentVersion="v1.4.7"/>
-      <DependedModule Id="SandBoxCore" DependentVersion="v1.4.7"/>
-      <DependedModule Id="Sandbox" DependentVersion="v1.4.7"/>
-      <DependedModule Id="StoryMode" DependentVersion="v1.4.7"/>
-    </DependedModules>
-    <DependedModuleMetadatas>
-      <DependedModuleMetadata id="Bannerlord.Harmony" order="LoadBeforeThis" version="2.4.2"/>
-      <DependedModuleMetadata id="Bannerlord.UIExtenderEx" order="LoadBeforeThis" version="2.13.3" />
-        <DependedModuleMetadata id="Native" order="LoadBeforeThis" version="1.4.7"/>
-        <DependedModuleMetadata id="SandBoxCore" order="LoadBeforeThis" version="1.4.7"/>
-        <DependedModuleMetadata id="Sandbox" order="LoadBeforeThis"  version="1.4.7"/>
-        <DependedModuleMetadata id="StoryMode" order="LoadBeforeThis" version="1.4.7"/>
+  <Url value="$moduleurl$" />
+  <DependedModules>
+    <DependedModule Id="Bannerlord.Harmony" DependentVersion="v$harmonyversion$" />
+    <DependedModule Id="Bannerlord.UIExtenderEx" DependentVersion="v$uiextenderexversion$" />
+    <DependedModule Id="Native" />
+    <DependedModule Id="SandBoxCore" />
+    <DependedModule Id="Sandbox" />
+  </DependedModules>
+  <DependedModuleMetadatas>
+    <DependedModuleMetadata id="Bannerlord.Harmony" order="LoadBeforeThis" version="v$harmonyversion$" />
+    <DependedModuleMetadata id="Bannerlord.UIExtenderEx" order="LoadBeforeThis" version="v$uiextenderexversion$" />
+    <DependedModuleMetadata id="Bannerlord.MBOptionScreen" order="LoadBeforeThis" version="v$mcmversion$" optional="true" />
+    <DependedModuleMetadata id="Native" order="LoadBeforeThis" />
+    <DependedModuleMetadata id="SandBoxCore" order="LoadBeforeThis" />
+    <DependedModuleMetadata id="Sandbox" order="LoadBeforeThis" />
   </DependedModuleMetadatas>
   <SubModules>
     <SubModule>
-      <Name value="$modulename$" />
-      <DLLName value="$modulename$.dll" />
-      <SubModuleClassType value="$modulename$.SubModule" />
-      <Tags />
+      <Name value="Bannerlord Module Loader" />
+      <DLLName value="Bannerlord.ModuleLoader.$moduleid$.dll" />
+      <SubModuleClassType value="Bannerlord.ModuleLoader.$moduleid$" />
+      <Tags>
+        <Tag key="LoaderFilter" value="$moduleid$.*.dll" />
+      </Tags>
     </SubModule>
   </SubModules>
   <Xmls>
-		<XmlNode>
-			<XmlName id="Items" path="book_items"/>
-			<IncludedGameTypes>
-				<GameType value = "Campaign"/>
-				<GameType value = "CampaignStoryMode"/>
-				<GameType value = "CustomGame"/>
-				<GameType value = "EditorGame"/>
-			</IncludedGameTypes>
-		</XmlNode>
-
-    <XmlNode>                
-			<XmlName id="NPCCharacters" path="characters"/>
-			<IncludedGameTypes>
-				<GameType value = "Campaign"/>
-				<GameType value = "CampaignStoryMode"/>
-				<GameType value = "CustomGame"/>
-				<GameType value = "EditorGame"/>
-			</IncludedGameTypes>
-		</XmlNode>  
-	</Xmls>
+    <XmlNode>
+      <XmlName id="Items" path="book_items"/>
+      <IncludedGameTypes>
+        <GameType value="Campaign"/>
+        <GameType value="CampaignStoryMode"/>
+        <GameType value="CustomGame"/>
+        <GameType value="EditorGame"/>
+      </IncludedGameTypes>
+    </XmlNode>
+    <XmlNode>
+      <XmlName id="NPCCharacters" path="characters"/>
+      <IncludedGameTypes>
+        <GameType value="Campaign"/>
+        <GameType value="CampaignStoryMode"/>
+        <GameType value="CustomGame"/>
+        <GameType value="EditorGame"/>
+      </IncludedGameTypes>
+    </XmlNode>
+  </Xmls>
 </Module>
