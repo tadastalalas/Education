@@ -1,0 +1,111 @@
+[center][size=4][color=#93c47d]Learn to read[/color]. Buy [color=#93c47d]books and scrolls[/color]. Train with traveling [color=#93c47d]scholars[/color].[/size]
+[size=4]Your companions read too, and your best people teach the rest of the party.[/size]
+[size=4]Buy new [color=#93c47d]weapon parts[/color] from the town smiths.[/size]
+
+[color=#93c47d][size=3]Supported game versions: 1.5.7, 1.4.8, 1.4.7.[/size][/color]
+
+[youtube]_9AY7dHWI9o[/youtube]
+[i][color=#6d9eeb]Promo[/color][/i]
+
+[youtube]d8u20WztYBY[/youtube]
+[i][color=#6d9eeb]Mod introduction by [url=https://www.youtube.com/@Artem1s]⚔ Artem ⚔[/url] (older version). [url=https://youtu.be/d8u20WztYBY?t=41]Starting from 0:41[/url][/color][/i]
+
+[img]https://imgur.com/vtjX6uX.png[/img]
+
+[img]https://i.imgur.com/fvzneHD.png[/img]
+
+[img]https://i.imgur.com/frKKb7Z.png[/img]
+
+[img]https://imgur.com/9OcIUrm.png[/img]
+
+[img]https://imgur.com/tSIJ2M4.png[/img]
+
+[img]https://imgur.com/iI9UO9k.png[/img]
+
+[img]https://imgur.com/yuKAVgk.png[/img]
+
+[img]https://imgur.com/GCQxaKn.png[/img]
+
+[img]https://imgur.com/C6D1rTi.png[/img]
+
+[img]https://imgur.com/wkI28r6.png[/img]
+[i][color=#6d9eeb](Original mod by [url=https://next.nexusmods.com/profile/LitauenLitauen]Litauen[/url]. Now maintained by [url=https://www.nexusmods.com/profile/TadasTheLithuanian]TadasTheLithuanian[/url])[/color][/i][/center]
+
+[color=#ffff00][size=4]Features[/size][/color]
+[color=#ffd966]Learn to read first - pay a town scholar 10 gold per hour. You need at least 3 Intelligence. The smarter you are, the faster you learn.[/color]
+[color=#93c47d]Books and scrolls for all 18 skills. A book gives about +30 skill. A scroll gives about +10, but you read it 3 times faster.[/color]
+[color=#ffd966]The more you know, the less you learn - books give nothing above 300 skill.[/color]
+[color=#93c47d]Read actively from the "Manage your education" settlement menu. On the map you read passively, but very slowly.[/color]
+[color=#ffd966]Book vendors travel weekly to nearby towns. Look for them in the tavern, the town center or the keep, depending on the hour. Bring at least 1000 gold.[/color]
+[color=#93c47d]Companions learn to read and read books on their own. Give them books in the Book Stash (Alt+F12 on the map). One companion reads one book at a time; optional auto-read picks the next book.[/color]
+[color=#ffd966]72 scholars (18 skills x 4 levels) travel between settlements. Train with them for 8 hours at 250 / 500 / 1000 / 2000 gold per hour.[/color]
+[color=#93c47d]The tavern keeper tells you where the book vendors (5 gold) and the scholars (15 gold) are.[/color]
+[color=#ffd966]A book icon shows on the map over settlements with a scholar or a vendor, once your scout reaches 200 Scouting.[/color]
+[color=#93c47d]Tutelage: every day the most skilled hero in your party in each skill teaches the other heroes. Teach your barbarians to eat with a fork![/color]
+[color=#ffd966]Weapon parts: learn new smithing parts from blacksmiths, weaponsmiths and armorers. Trade, Smithing and Charm lower the price.[/color]
+[color=#93c47d]Skill learning never fully stops - the learning rate is at least 0.05.[/color]
+[color=#ffd966]Vanilla perks, attributes, focus points and the level cap are untouched. Books, scholars and tutelage only give skill XP.[/color]
+[color=#93c47d]Works with or without Mod Configuration Menu.[/color]
+[color=#ffd966]Translations for 13 languages.[/color]
+
+[center][color=#6fa8dc][size=4]Additional languages included (no extra file needed)[/size][/color]
+Português (BR), 简体中文, 繁體中文, Deutsch, Français, Italiano, 日本語, 한국어, Polski, Русский, Español (LA), Türkçe, Українська
+Brazilian Portuguese by Arhamis, Turkish by SteelCrow13, Polish by Alvaror, Ukrainian by KonorwsUA, Russian by KonorwsUA and Woozle, Simplified Chinese by dontkillchicken, Spanish by ShadoWhite00, Japanese by Gedevan-Aleksizde, the others and the missing lines using copilot ai translation.
+Want to translate or fix a translation? [color=#93c47d]You have the permission[/color]. Send it to me or open a pull request on [url=https://github.com/tadastalalas/Education]GitHub[/url]. [color=#e06666]Do not release translations as a separate mod.[/color][/center]
+
+[color=#ffff00][size=4]Settings[/size][/color]
+[color=#ffd966]Logging for debugging[/color] - default [color=#e06666]off[/color]
+[color=#6fa8dc]With Mod Configuration Menu:[/color] change them in game under [color=#ffd966]Options > Mod Options[/color]. Changes apply at once.
+[color=#6fa8dc]Without Mod Configuration Menu:[/color] open [color=#ffd966]Modules[/color]\[color=#f1c232]Education[/color]\[color=#ffd966]ModConfiguration.xml[/color] in any text editor. The file is read every time a campaign is started or loaded. If it is deleted or broken, the mod creates a new one with the default values.
+
+[color=#ffff00][size=4]Game versions[/size][/color]
+[color=#93c47d]1.5.7[/color], [color=#93c47d]1.4.8[/color], [color=#93c47d]1.4.7[/color] in the same download. The mod picks the right files for your game by itself.
+
+[color=#ffff00][size=4]Compatibility[/size][/color]
+Can be added [color=#93c47d]anytime[/color]. Can be removed anytime too - your books turn to trash, but the learned skills stay.
+[color=#e06666]Saves from Education (v1.12.0 and older) do not work with this version - start a new campaign.[/color]
+Two small Harmony patches (the minimum learning rate and the "Can read!" map notification); everything else uses campaign events.
+Works with [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/3826]Banner Kings[/url] - many features overlap, but they complement each other.
+May be [color=#e06666]not compatible with[/color] [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/5167]Armies and Armories[/url], as reported [url=https://forums.nexusmods.com/index.php?/topic/12644772-education/?p=122114082]here[/url].
+
+[color=#ffff00][size=4]Requirements[/size][/color]
+[url=https://www.nexusmods.com/mountandblade2bannerlord/mods/2006]Harmony[/url] - [color=#e06666]required[/color].
+[url=https://www.nexusmods.com/mountandblade2bannerlord/mods/2102]UIExtenderEx[/url] - [color=#e06666]required[/color].
+[url=https://www.nexusmods.com/mountandblade2bannerlord/mods/612]Mod Configuration Menu[/url] - [color=#6aa84f]optional[/color], for changing the settings in game.
+
+[color=#ffff00][size=4]Installation[/size][/color]
+Updating? [color=#e06666]Delete the old mod folder first[/color], never overwrite it. The old folder was [color=#ffd966]Modules[/color]\[color=#f1c232]Education[/color].
+Advisable to use [color=#ffd966]7zip[/color] to extract archive.
+Put it in [color=#ffd966]Mount & Blade II Bannerlord[/color]\[color=#f1c232]Modules[/color] folder.
+Enable the mod in the launcher. [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/2006]Harmony[/url], [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/2102]UIExtenderEx[/url] and [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/612]Mod Configuration Menu[/url] (if you use it) must be above it.
+
+[color=#ffff00][size=4]Found a problem?[/size][/color]
+Generate a crash report link using [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/2018]ButterLib[/url] mod. How to do that the mini guide is here: [url=http://bannerlordmodding.lt/guides/how_to_report_a_crash/]How To Report A Crash[/url]
+Turn on [color=#ffd966]Logging for debugging[/color] in [color=#ffd966]MCM[/color] settings or [color=#ffd966]ModConfiguration.xml[/color] in mod folder, [color=#f6b26b]repeat the problem[/color], then attach the file from [color=#ffd966]Modules[/color]\[color=#f1c232]Education[/color]\[color=#ffd966]logs[/color] to your [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/2018]ButterLib[/url] crash report.
+
+[color=#a4c2f4]Assets:[/color]
+Texts by ChatGPT, images by Midjourney, audio by Synthesia.
+Book 3D model by [url=https://sketchfab.com/3d-models/old-book-82aaeeee756b43d3935d31b1a7e1baae]AlbertVictory[/url].
+
+[color=#a4c2f4]Inspired by:[/color]
+[url=https://www.nexusmods.com/mountandblade2bannerlord/mods/3942]BookMod[/url] by Siile, [url=https://www.youtube.com/watch?v=OsbeRmpQwWs]Books & Scrolls[/url] by Bloc, [url=https://www.moddb.com/mods/the-old-realms]The Old Realms[/url], [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/3826]Banner Kings[/url], Warband and Prophecy of Pendor.
+Scholars - [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/2095]Xorberax's Scholars of Calradia[/url].
+Tutelage - [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2897212014]Metallichi[/url].
+Weapon parts - [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/1912]Buy Smithing Parts[/url].
+
+[color=#a4c2f4]From the original author, [/color][color=#ffff00][url=https://next.nexusmods.com/profile/LitauenLitauen]Litauen[/url][/color][color=#a4c2f4]:[/color]
+[i]"My first try of modding Bannerlord. Thanks to Lesser Scholar for his [url=https://forums.taleworlds.com/index.php?threads/youtube-modding-tutorial-series-19-parts-mod-setup-dialogs-game-menu-gauntletui-etc.451081/]tutorial series[/url]."[/i]
+Modding notes as I learn along the way: [url=https://docs.bannerlordmodding.lt]https://docs.bannerlordmodding.lt[/url]
+
+[color=#a4c2f4]General Credits:[/color]
+[url=https://www.nexusmods.com/mountandblade2bannerlord/mods/3826]Banner Kings[/url] developer βασιλεύςඞ for GauntletUI code used with permission.
+[url=https://www.youtube.com/@Artem1s]⚔ Artem ⚔[/url] and [url=https://www.nexusmods.com/users/89144138?tab=user+files]order_without_power[/url] for help with the round notification/popup.
+[url=https://next.nexusmods.com/profile/LesserScholar]Lesser Scholar[/url] who made extensive [url=https://www.youtube.com/watch?v=tOziMRXJ7tM&list=PLzebdAxJeltRwfJ8jzsNolgHkRvLjoCRC]Artisan Workshop Mod Tutorial[/url].
+[url=https://next.nexusmods.com/profile/LitauenLitauen]LitauenLitauen[/url] for his priceless modding documentation at [url=http://bannerlordmodding.lt/]BannerlordModding.lt[/url].
+Mount & Blade Modding community [url=https://discord.gg/TGpNRpXGQq]Discord Channel[/url].
+
+[color=#a4c2f4]Source On GitHub:[/color] [url=https://github.com/tadastalalas/Education]https://github.com/tadastalalas/Education[/url]
+[color=#a4c2f4]Issues, Suggestions & Other Miscellaneous:[/color] [url=https://discord.gg/NwS7yQgxvu]https://discord.gg/NwS7yQgxvu[/url]
+[color=#a4c2f4]Comprehensive Bannerlord Modding Guide:[/color] [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/11354]Vanilla Plus Proper Modding Notes[/url]
+[color=#a4c2f4]Other Mods:[/color] [url=https://www.nexusmods.com/profile/TadasTheLithuanian/mods]TadasTheLithuanian Nexus Profile[/url]
+[color=#a4c2f4]Support Me On:[/color] [url=https://ko-fi.com/tadasthelithuanian]https://ko-fi.com/tadasthelithuanian[/url] [color=#a4c2f4]or[/color] [url=https://paypal.me/tadastalalas]https://paypal.me/tadastalalas[/url]

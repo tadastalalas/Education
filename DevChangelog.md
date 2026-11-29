@@ -1,0 +1,34 @@
+# Developer changelog
+
+## EDU v1.5.7.0
+- Migrated to the shared mod template: one download, one DLL per game version (1.5.7, 1.4.8, 1.4.7), chosen by `Bannerlord.ModuleLoader`.
+  - New `Education.csproj` (`Bannerlord.BuildResourcesLite.Sdk`, netstandard2.0; game versions from the shared `..\supported-game-versions.txt`); `_Module\SubModule.xml` from the template (Harmony 2.4.2, UIExtenderEx 3.0.3 required, MCM 5.13.1 optional; StoryMode dependency dropped).
+  - Patch targets checked against 1.5.7, 1.4.8 and 1.4.7; no `#if` needed.
+- Layout: `Behaviors\` (`EducationBehaviour` partials, `Companions`, `EducationTutelage`), `Core\`, `Data\`, `Diagnostics\`, `Patches\`, flat `UI\`. File-scoped namespaces that match the folders.
+  - `Helpers\LTHelpers.cs` → `Core\EducationHelpers.cs` (LINQ-free; unused `GetClosestSettlement`, `GetModName` removed).
+  - `LTEducationHarmony.cs` split into `Patches\DefaultCharacterDevelopmentModelPatch.cs` and `Patches\MapNotificationVMPatch.cs`.
+  - `CustomSaveDefiner` → `Data\EducationSaveDefiner.cs` (same base id 1885468684 and ids).
+  - `UI\NameplateIcon\*`, `UI\Popup\*`, `UI\BookStash\*`, `UI\MapNotification\*` → `UI\`.
+- Logging: `EducationLogger` → `Diagnostics\EduLog` (file log in `Modules\Education\logs`, gated by `ModSettings.LoggingEnabled`) + `Core\EducationMessages` (player messages only).
+  - Former on-screen debug output (vendor locations, price per hour, "Loaded") now goes to `EduLog.Debug`.
+- Settings: `Core\ModSettings`, `Data\ModConfiguration` (`ModConfiguration.xml` without MCM), `Data\MCMSettings` (MCM Id `Education`). Only setting: `LoggingEnabled`.
+- Texts: all `{=id}` strings moved to `Core\Texts.cs`; 4 new ids (`EDU_28bRgPh`, `EDU_m95llya`, `EDU_tqoURIB`, `EDU_DilHauA`) in all 14 language files.
+- Numbers and ids: `Core\EducationBalance*.cs` (partials per area), `Core\GameIds.cs` (menus, items, vendors), `UIManager.BookStashWindowId`.
+- Menu and dialog lambdas with more than one statement → named `<id>_on_condition` / `_on_consequence` / `_on_init` / `_on_tick` methods. LINQ removed from tick and nameplate paths.
+- Feature headers `// EDU-FEATURE:` on behaviors, patches and UI mixins.
+- Renamed the module `LT_Education` → `Education` (module id, DLL, csproj/sln, root namespace `Education`, Harmony/UIExtender id `education`, console command `education.debug`).
+- Dropped every remaining LT/LTE prefix; old-save compatibility is no longer kept.
+  - Types/files: `LT_EducationBehaviour` → `EducationBehaviour`, `LTECompanionEducationData` → `CompanionEducationData`, `LTECompanions` → `Companions` (field `_companions`), `LTECanReadMapNotification(VM)` → `CanReadMapNotification(VM)` (`UI\MapNotification\CanReadMapNotification.cs`), `LTEWeaponParts.cs` → `WeaponParts.cs`, `LTDecisionElement` → `DecisionElement`, `LTUIManager` → `UIManager`.
+  - Vanilla name clashes get the `Education` prefix: `LTLogger` → `EducationLogger` (clashes with `TaleWorlds.Library.Logger`), `LTHelpers` → `EducationHelpers`, `LTMapView` → `EducationMapView`, `LTViewModel` → `EducationViewModel`. Files `LTEBookStashVM.cs`/`LTEBookVM.cs` → `EducationBookStashVM.cs`/`EducationBookVM.cs`.
+  - Namespaces `LT.UI*` → `Education.UI*`, `LT.Helpers` + `LT.Logger` → `Education.Helpers`.
+  - SyncData keys `LTEducation_<field>` → `<field>` (e.g. `bookProgress`).
+  - String ids `LTE<5 digits>` / `LTE_<7 chars>` → `EDU0000000`..`EDU0000350`, sequential in English file order, in code and all 14 language files.
+  - Voice/text ids `lteducation_*` → `education_*` (`voiced_lines_en.xml`, `EducationDialogs.cs`).
+  - Character ids `lt_education_book_vendor1..3` → `education_book_vendor1..3`.
+  - Sprites `lt_education_book*`/`lt_education_scholar*`/`lt_education_popup*` → `education_*`, `lt_book_map_icon` → `education_book_map_icon`.
+  - Prefabs `LTEBookStash`/`LTETestPopup` → `EducationBookStash`/`EducationTestPopup`.
+  - Player changelog `_Module\LTE_Changelog.txt` → `_Module\Changelog.txt`.
+  - Kept: sprite categories `ui_lt_books`, `ui_lte_scholars`, `ui_lt_education_menu_bg`, `ui_lt_education_popups` and mesh `lt_book_mesh` (baked into `pack0.tpac`); map notification brush/style `lte_can_read` and sprite `lte_can_read_notification` (other mods' `Map.Notification.Type.Circle.Image` brushes reference them).
+  - Save compat: broken. Behaviour data-store id, SyncData keys and character ids changed; 1.11.x saves cannot be loaded. New campaign required.
+  - Test: new campaign; vendors spawn and greet (voiced lines), books show sprites and " [Read]" tag, scholar training menu/images, "Can read!" map notification icon, Book Stash (Alt+F12), translations in a non-English language. Run once without MCM (`ModConfiguration.xml` created, `LoggingEnabled` writes `logs\`) and once with MCM (setting in Mod Options), on 1.5.7 and 1.4.8.
+- `_Module\GUI\Brushes\CustomMapNotification.xml`: added the vanilla 1.5.7 `blood_feud_*` layers and styles (6), Fourberie `fb_scheme_*` (3) and Arena Overhaul Redux `custom_arena_overhaul_*_tournament_map_notification` (2), copied from the ArenaOverhaulRedux brush file.
