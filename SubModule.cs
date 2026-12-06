@@ -3,6 +3,7 @@ using Bannerlord.UIExtenderEx;
 using Education.Behaviors;
 using Education.Core;
 using Education.Diagnostics;
+using Education.Models;
 using Education.UI;
 using HarmonyLib;
 using TaleWorlds.CampaignSystem;
@@ -61,6 +62,7 @@ public class SubModule : MBSubModuleBase
             ModSettings.Reload();
             EduLog.Debug(ModInfo.ModuleId + " v" + ModInfo.Version + " loaded.");
             campaignStarter.AddBehavior(new EducationBehaviour());
+            campaignStarter.AddModel(new EduCharacterDevelopmentModel());
         }
         catch (Exception ex)
         {

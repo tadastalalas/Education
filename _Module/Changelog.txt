@@ -1,4 +1,10 @@
+EDU v1.5.7.1 :
+
+- Book vendors now appear in overhauls that remove the Sturgia or Aserai culture (e.g. Dell'arte Della Guerra) instead of crashing the game at load.
+- The minimum learning rate (skills can always grow, slowly) now also works with mods that change skill learning. Load Education after those mods.
+
 EDU v1.5.7.0 :
+
 - The mod is renamed from LT_Education to Education. Delete the old Modules\LT_Education folder. Saves from older versions do not work: start a new campaign.
 - The console command is now "education.debug".
 - Supports game versions 1.5.7, 1.4.8 and 1.4.7 in one download.
@@ -9,6 +15,7 @@ EDU v1.5.7.0 :
 - Blood feud (game 1.5.7), Fourberie and Arena Overhaul Redux map notifications now show their icons.
 
 EDU v1.12.0 :
+
 - Dead book vendors are now replaced by a new vendor with the same name, at the next weekly update or when loading the game.
 - The new vendor starts with fresh relations. The dead one stays in the encyclopedia.
 - Book vendors no longer die of old age.
@@ -51,4 +58,5 @@ EDU v1.12.0 :
 - Renamed the language files to the standard names.
 
 EDU v1.11.4 :
+
 - Updated for game version 1.4.7-8.

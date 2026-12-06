@@ -10,7 +10,9 @@ using TaleWorlds.CampaignSystem.Party;
 using TaleWorlds.CampaignSystem.Settlements;
 using TaleWorlds.CampaignSystem.Settlements.Locations;
 using TaleWorlds.Core;
+using TaleWorlds.Library;
 using TaleWorlds.Localization;
+using TaleWorlds.ObjectSystem;
 
 namespace Education.Behaviors;
 
@@ -58,7 +60,6 @@ public partial class EducationBehaviour : CampaignBehaviorBase
 
     private void CreateVendors()
     {
-
         if (_vendorList == null) _vendorList = new List<Hero> { };
 
         CharacterObject vendor1CharacterObject = TaleWorlds.ObjectSystem.MBObjectManager.Instance.GetObject<CharacterObject>(GameIds.BookVendor1);
@@ -70,6 +71,10 @@ public partial class EducationBehaviour : CampaignBehaviorBase
             EducationMessages.ShowRed(Texts.Ids.EducationCantCreateBook);
             return;
         }
+        
+        EnsureVendorCultureLoaded(vendor1CharacterObject);
+        EnsureVendorCultureLoaded(vendor2CharacterObject);
+        EnsureVendorCultureLoaded(vendor3CharacterObject);
 
         bool vendor1OK = false;
         bool vendor2OK = false;
@@ -129,13 +134,28 @@ public partial class EducationBehaviour : CampaignBehaviorBase
                     HeroHelper.SpawnHeroForTheFirstTime(vendor, randomSettlement);
                 }
             }
-
             SetVendorSkills(vendor);
-
         }
-
         GiveBooksToVendors();
+    }
+    
+    // Overhauls can drop the vanilla culture a vendor template uses (Dell'arte Della Guerra has no sturgia);
+    // the game then keeps an empty placeholder culture without name lists and hero creation crashes.
+    private static void EnsureVendorCultureLoaded(CharacterObject template)
+    {
+        CultureObject? culture = template.Culture;
+        if (culture != null && culture.MaleNameList != null && culture.FemaleNameList != null) return;
 
+        MBReadOnlyList<CultureObject> cultures = MBObjectManager.Instance.GetObjectTypeList<CultureObject>();
+        for (int i = 0; i < cultures.Count; i++)
+        {
+            CultureObject candidate = cultures[i];
+            if (!candidate.IsMainCulture || candidate.MaleNameList == null || candidate.FemaleNameList == null) continue;
+
+            EduLog.Warn("Vendor " + template.StringId + ": culture " + (culture?.StringId ?? "-") + " not loaded, using " + candidate.StringId);
+            ((BasicCharacterObject)template).Culture = candidate;
+            return;
+        }
     }
 
     // changing vendor location inside the city based on time of the day
