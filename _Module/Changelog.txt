@@ -1,3 +1,8 @@
+EDU v1.5.7.2 :
+
+- This mod now only supports the latest game version, 1.5.7. The last version for 1.4.8 is under "Old files" on Nexus.
+- Fixed the round map notifications of some other mods losing their icons when this mod was installed too.
+
 EDU v1.5.7.1 :
 
 - Book vendors now appear in overhauls that remove the Sturgia or Aserai culture (e.g. Dell'arte Della Guerra) instead of crashing the game at load.
@@ -51,9 +56,9 @@ EDU v1.12.0 :
 - Added German, French, Italian, Korean and Traditional Chinese translations.
 - Completed the Brazilian Portuguese translation and translated the missing lines in all other languages.
 - Fixed many wrong or broken lines in the Chinese, Japanese, Polish, Russian, Spanish, Turkish, Ukrainian and Brazilian Portuguese translations.
-	Fixed the "You can't read..." message saying the opposite in all languages.
-	Fixed broken text values (names, gold, line breaks) in Turkish, Spanish, Ukrainian, Japanese and Russian.
-	Fixed the word "and" in settlement lists being empty in Spanish and Brazilian Portuguese.
+   Fixed the "You can't read..." message saying the opposite in all languages.
+   Fixed broken text values (names, gold, line breaks) in Turkish, Spanish, Ukrainian, Japanese and Russian.
+   Fixed the word "and" in settlement lists being empty in Spanish and Brazilian Portuguese.
 - Fixed the Book Stash "Close" button, the "INT" label and several error messages not being translated.
 - Renamed the language files to the standard names.
 

@@ -5,7 +5,6 @@ using System.Reflection;
 using Education.Core;
 using Education.Diagnostics;
 using Education.UI;
-using HarmonyLib;
 using TaleWorlds.CampaignSystem;
 using TaleWorlds.CampaignSystem.Encounters;
 using TaleWorlds.CampaignSystem.Extensions;
@@ -87,7 +86,7 @@ public partial class EducationBehaviour : CampaignBehaviorBase
         string readSuffix = readTO.ToString();
         if (!bookItem.Name.ToString().EndsWith(readSuffix)) {
             // ItemObject.Name has a private setter
-            PropertyInfo propertyInfo = AccessTools.Property(typeof(ItemObject), "Name");
+            PropertyInfo propertyInfo = typeof(ItemObject).GetProperty(nameof(ItemObject.Name));
             MethodInfo setter = propertyInfo.GetSetMethod(true);
             TextObject newItemName = new(bookItem.Name + readSuffix);
             setter.Invoke(bookItem, new object[] { newItemName });

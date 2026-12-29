@@ -5,7 +5,6 @@ using Education.Core;
 using Education.Diagnostics;
 using Education.Models;
 using Education.UI;
-using HarmonyLib;
 using TaleWorlds.CampaignSystem;
 using TaleWorlds.CampaignSystem.GameState;
 using TaleWorlds.Core;
@@ -20,27 +19,22 @@ public class SubModule : MBSubModuleBase
     private const string BannerKingsModuleId = "BannerKings";
     private const string BookStashOpenSound = "event:/ui/notification/quest_start";
 
-    private Harmony? _harmony;
     private UIExtender? _uiExtender;
 
-    // PatchAll runs here: attribute patches are active from module load on.
     protected override void OnSubModuleLoad()
     {
         base.OnSubModuleLoad();
         try
         {
-            _harmony = new Harmony(ModInfo.HarmonyId);
-            // Assembly passed explicitly: the no-argument PatchAll() takes it from the call stack, which under the
-            // module loader can be the loader's assembly, so no patch would be applied.
-            _harmony.PatchAll(typeof(SubModule).Assembly);
+            MapNotificationRegistration.Enable();
             _uiExtender = UIExtender.Create(ModInfo.UIExtenderId);
             _uiExtender.Register(typeof(SubModule).Assembly);
             _uiExtender.Enable();
-            EduLog.Debug("Patches and UI extensions applied.");
+            EduLog.Debug("Map notification and UI extensions registered.");
         }
         catch (Exception ex)
         {
-            EduLog.Error("PatchAll failed.", ex);
+            EduLog.Error("Could not register the UI extensions.", ex);
             throw;
         }
     }
@@ -48,7 +42,7 @@ public class SubModule : MBSubModuleBase
     protected override void OnSubModuleUnloaded()
     {
         base.OnSubModuleUnloaded();
-        _harmony?.UnpatchAll(ModInfo.HarmonyId);
+        MapNotificationRegistration.Disable();
     }
 
     protected override void OnGameStart(Game game, IGameStarter gameStarterObject)

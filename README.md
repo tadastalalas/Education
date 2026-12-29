@@ -3,6 +3,22 @@
 
 Nexus link: https://www.nexusmods.com/mountandblade2bannerlord/mods/5157
 
+- **Game version:** 1.5.7
+- **Required:** [UIExtenderEx](https://www.nexusmods.com/mountandblade2bannerlord/mods/2102), which itself needs [Harmony](https://www.nexusmods.com/mountandblade2bannerlord/mods/2006)
+- **Optional:** [Mod Configuration Menu](https://www.nexusmods.com/mountandblade2bannerlord/mods/612), for changing the settings in game
+
+## Features
+
+All features, with their conditions and source files, are listed in [FEATURES.md](FEATURES.md).
+
+## Building
+
+Create a file `supported-game-versions.txt` one folder above this one, with the single line `v1.5.7`. Then:
+
+```
+dotnet build Education.csproj -c Release
+```
+
 ## Credits and distribution permission
 
     Other user's assets 
@@ -45,6 +61,6 @@ Book 3D model by: AlbertVictory https://sketchfab.com/3d-models/old-book-82aaeee
 
 Brazilian Português (BR) Translation by Arhamis
 
-Some GauntletUI code used with permission by [Banner Kings](https://www.nexusmods.com/mountandblade2bannerlord/mods/3826) mod developer βασιλεύςඞ - huge thanks for that! 
+Huge thanks to [Banner Kings](https://www.nexusmods.com/mountandblade2bannerlord/mods/3826) developer βασιλεύςඞ for help with the GauntletUI code! 
 
 Modding notes as I learn along the way: https://docs.bannerlordmodding.lt

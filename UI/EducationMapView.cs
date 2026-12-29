@@ -1,4 +1,4 @@
-// This code is used from the Banner Kings mod [https://www.nexusmods.com/mountandblade2bannerlord/mods/3826] with the permission from the mod author βασιλεύςඞ
+// Based on code from Banner Kings by βασιλεύςඞ: https://www.nexusmods.com/mountandblade2bannerlord/mods/3826
 
 using System;
 using SandBox.View.Map;
