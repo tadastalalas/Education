@@ -145,7 +145,7 @@ Want to translate or fix a translation? [color=#93c47d]You have the permission[/
    Modding notes as I learn along the way: [url=https://docs.bannerlordmodding.lt]https://docs.bannerlordmodding.lt[/url]
 
 [color=#a4c2f4]General Credits:[/color]
-   Thanks to [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/3826]Banner Kings[/url] developer βασιλεύςඞ for help with the GauntletUI code.
+   Thanks to [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/3826]Banner Kings[/url] developer βασιλεύςඞ for the GauntletUI code, used with permission.
    Thanks to [url=https://www.youtube.com/@Artem1s]⚔ Artem ⚔[/url] and [url=https://www.nexusmods.com/users/89144138?tab=user+files]order_without_power[/url] for help with the round notification/popup.
    Thanks to [url=https://next.nexusmods.com/profile/LesserScholar]Lesser Scholar[/url], who made the extensive [url=https://www.youtube.com/watch?v=tOziMRXJ7tM&list=PLzebdAxJeltRwfJ8jzsNolgHkRvLjoCRC]Artisan Workshop Mod Tutorial[/url].
    Thanks to [url=https://next.nexusmods.com/profile/LitauenLitauen]LitauenLitauen[/url] for his priceless modding documentation at [url=http://bannerlordmodding.lt/]BannerlordModding.lt[/url].
