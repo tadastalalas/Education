@@ -1,11 +1,12 @@
 using Education.Core;
+using Education.Data;
 using MCM.Abstractions.Attributes;
 using MCM.Abstractions.Attributes.v2;
 using MCM.Abstractions.Base.Global;
 
-namespace Education.Data;
+namespace Education.Mcm;
 
-// Used only when MCM is loaded. The only file that may use MCM types.
+// Compiled into Education.MCM.dll (Mcm.targets), which is loaded only when MCM is active. MCM types belong only in this folder.
 internal class MCMSettings : AttributeGlobalSettings<MCMSettings>
 {
     // Changing it resets every player's saved settings.

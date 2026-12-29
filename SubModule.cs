@@ -24,6 +24,7 @@ public class SubModule : MBSubModuleBase
     protected override void OnSubModuleLoad()
     {
         base.OnSubModuleLoad();
+        McmBridge.Load();
         try
         {
             MapNotificationRegistration.Enable();
