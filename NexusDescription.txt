@@ -2,7 +2,7 @@
 [size=4]Your companions read too, and your best people teach the rest of the party.[/size]
 [size=4]Buy new [color=#93c47d]weapon parts[/color] from the town smiths.[/size]
 
-[color=#93c47d][size=3]Supported game versions: 1.5.7. And legacy 1.4.8.[/size][/color]
+[color=#93c47d][size=3]Supported game versions: 1.5.8. And legacy 1.4.8.[/size][/color]
 
 [youtube]_9AY7dHWI9o[/youtube]
 [i][color=#6d9eeb]Promo[/color][/i]
@@ -52,10 +52,9 @@
 [color=#6fa8dc]   Will it work with that other mod? [/color][color=#93c47d]Most likely yes.[/color] A mod that [color=#e06666]changes how fast skills are learned[/color] should be above this one in the load order. If you see something strange with another mod, tell me.
 [color=#6fa8dc]   Can I use a save from the old LT_Education? [/color][color=#e06666]No.[/color] Saves from v1.12.0 and older do not work. Start a new campaign.
 
-[color=#ffff00][size=4]What's new in v1.5.7.3 (since v1.5.7.1)[/size][/color]
-[color=#93c47d]   Fixed: the game stopped at launch when Mod Configuration Menu was not installed. It is optional again.[/color]
-[color=#ffd966]   This mod now only supports the latest game version, 1.5.7. The last version for 1.4.8 is under "Old files".[/color]
-[color=#93c47d]   The round map notifications of other mods keep their icons when this mod is installed too.[/color]
+[color=#ffff00][size=4]What's new in v1.5.8.0 (since v1.5.7.3)[/size][/color]
+[color=#ffd966]   Updated for game version 1.5.8 (War Sails 1.3.8).[/color]
+[color=#93c47d]   Improved the Traditional Chinese translation: it now uses the game's own words.[/color]
 
 [color=#ffff00][size=4]Features[/size][/color]
 [color=#6fa8dc][size=3]Learn to read[/size][/color]
@@ -104,7 +103,7 @@ Want to translate or fix a translation? [color=#93c47d]You have the permission[/
 [color=#6fa8dc]   Without Mod Configuration Menu:[/color] open [color=#ffd966]Modules[/color]\[color=#f1c232]Education[/color]\[color=#ffd966]ModConfiguration.xml[/color] in any text editor. The file is read every time a campaign is started or loaded. If it is deleted or broken, the mod creates a new one with the default values.
 
 [color=#ffff00][size=4]Game versions[/size][/color]
-[color=#93c47d]   1.5.7[/color]. For 1.4.8, use the last version for it under "Old files".
+[color=#93c47d]   1.5.8[/color]. For 1.4.8, use the last version for it under "Old files".
 
 [color=#ffff00][size=4]Compatibility[/size][/color]
    Can be added [color=#93c47d]anytime[/color]. Can be removed anytime too - your books turn to trash, but the learned skills stay. Click a waiting "Can read!" notification away first, then save.

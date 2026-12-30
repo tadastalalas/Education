@@ -3,7 +3,7 @@
 
 Nexus link: https://www.nexusmods.com/mountandblade2bannerlord/mods/5157
 
-- **Game version:** 1.5.7
+- **Game version:** 1.5.8
 - **Required:** [UIExtenderEx](https://www.nexusmods.com/mountandblade2bannerlord/mods/2102), which itself needs [Harmony](https://www.nexusmods.com/mountandblade2bannerlord/mods/2006)
 - **Optional:** [Mod Configuration Menu](https://www.nexusmods.com/mountandblade2bannerlord/mods/612), for changing the settings in game
 
@@ -13,7 +13,7 @@ All features, with their conditions and source files, are listed in [FEATURES.md
 
 ## Building
 
-Create a file `supported-game-versions.txt` one folder above this one, with the single line `v1.5.7`. Then:
+Create a file `supported-game-versions.txt` one folder above this one, with the single line `v1.5.8`. Then:
 
 ```
 dotnet build Education.csproj -c Release
