@@ -1,0 +1,6 @@
+Not covered by LICENSE.txt:
+
+3D model of the books: "Old book" by AlbertVictory
+https://sketchfab.com/3d-models/old-book-82aaeeee756b43d3935d31b1a7e1baae
+License: Creative Commons Attribution 4.0, http://creativecommons.org/licenses/by/4.0/
+Converted to the format of the game.
