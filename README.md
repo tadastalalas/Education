@@ -9,7 +9,7 @@ Nexus link: https://www.nexusmods.com/mountandblade2bannerlord/mods/5157
 
 ## Features
 
-All features, with their conditions and source files, are listed in [FEATURES.md](FEATURES.md).
+All features are described on the [Nexus page](https://www.nexusmods.com/mountandblade2bannerlord/mods/5157).
 
 ## Building
 
